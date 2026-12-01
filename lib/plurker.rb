@@ -3,12 +3,12 @@
 require 'json'
 require 'time'
 
-# For Plurk API errors
-class PlurkApiError < StandardError
-end
-
 # Class that actually does the plurking.
 class Plurker
+  # For Plurk API errors
+  class PlurkApiError < StandardError
+  end
+
   ERROR_KEY = 'error_text'
 
   def initialize(periods:)
